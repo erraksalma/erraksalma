@@ -6,4 +6,5 @@
 - 🚀 I'm interested in building useful applications and solving problems through code.
 - 🤝 I'm always looking to learn new technologies and improve myself in IT.
 - 📚 I'm a curious developer and a self-learner.
+-  📫 How to reach me: [salmaerrak7@gmail.com](mailto:salmaerrak7@gmail.com)
 
